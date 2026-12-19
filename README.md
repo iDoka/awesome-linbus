@@ -34,6 +34,7 @@ This is a [LIN](http://en.wikipedia.org/wiki/Local_Interconnect_Network) protoco
 ## Intro
 
 * [LIN Bus Explained](https://www.csselectronics.com/pages/lin-bus-protocol-intro-basics) - A Simple Intro.
+* [How the LIN Bus Works (3D)](https://ocsaly.com/how-lin-bus-works/) - Free interactive 3D explainer of a car LIN network: master and slave nodes, frame header and response, schedule table, and how LIN hangs off a CAN gateway.
 
 ## SW Tools
 
